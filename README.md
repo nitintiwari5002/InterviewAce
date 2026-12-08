@@ -31,19 +31,9 @@ InterviewAce is an AI-powered web application built with Streamlit to help job s
 
 ##  Architecture
 
-```text
-User
- |
- v
-Streamlit Community Cloud
- |
- v
-Groq
- |
- v
-GPT-OSS-120B
-```
-
+<p align='center'>
+<img width="512" height="512" alt="InterviewAce Architecture Flowchart" src="https://github.com/user-attachments/assets/bdd77c7c-96eb-4689-8c7c-0d2afab4dac4" />
+</p>
 The web interface is hosted on Streamlit Community Cloud, while the AI model is fetched via API by the Groq platform.
 
 ---
