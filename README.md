@@ -1,3 +1,6 @@
+<p align='center'>
+<img width="256" height="256" alt="Mini (2)" src="https://github.com/user-attachments/assets/0cf677a7-e536-48a7-93d5-dcc6a6e52454" />
+</p>
 #  InterviewAce
 ### Your AI-Powered Interview & Resume Preparation Companion
 
