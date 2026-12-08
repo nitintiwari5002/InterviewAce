@@ -223,7 +223,7 @@ Keep the gateway dependencies separate from the Streamlit requirements unless th
 
 **Shaurya**
 
-Built with ❤️ using Python, Streamlit, Ollama(phi3:mini),FastAPI and Uvicorn.
+Built with using Python, Streamlit, Groq(model = 'gpt-OSS-120B')
 
 ---
 
