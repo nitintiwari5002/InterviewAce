@@ -1,4 +1,3 @@
-
 #  InterviewAce
 ### Your AI-Powered Interview & Resume Preparation Companion
 
